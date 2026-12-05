@@ -1,0 +1,27 @@
+{
+    "version": "0.10.0",
+    "description": "OSINT and attack-surface scanner: CLI, REST API, web UI and MCP server",
+    "homepage": "https://spiderfootplus.com",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/spiderfootplus/spiderfootplus/releases/download/v0.10.0/spiderfootplus-x86_64-pc-windows-msvc.zip",
+            "hash": "11b148d243cabdb60d359aec618f355ee69efa3fbf00395ca2a0c071a8965eca"
+        }
+    },
+    "bin": "spiderfootplus.exe",
+    "checkver": {
+        "github": "https://github.com/spiderfootplus/spiderfootplus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/spiderfootplus/spiderfootplus/releases/download/v$version/spiderfootplus-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "https://github.com/spiderfootplus/spiderfootplus/releases/download/v$version/SHA256SUMS",
+                    "regex": "$sha256\\s+spiderfootplus-x86_64-pc-windows-msvc.zip"
+                }
+            }
+        }
+    }
+}
